@@ -1,5 +1,28 @@
 [
   {
+    "build": 34,
+    "date": "2026-12-04",
+    "headline": "Search the Tab and compare what each of you put in",
+    "items": [
+      {
+        "kind": "new",
+        "text": "Search the Tab by expense name, category, or amount. Typing 86 finds every expense from $86.00 to $86.99, and 86.40 finds that exact amount."
+      },
+      {
+        "kind": "new",
+        "text": "The Tab shows what each member has put in. Tap someone's total to see only the expenses they paid."
+      },
+      {
+        "kind": "new",
+        "text": "Pick all time, a month, or a year to see what everyone put in over that period, together with any search."
+      },
+      {
+        "kind": "improved",
+        "text": "Sort search results by newest or largest from the menu above the list."
+      }
+    ]
+  },
+  {
     "build": 33,
     "date": "2026-11-24",
     "headline": "Insights fix on the open iPhone Duo",
